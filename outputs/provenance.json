@@ -1,0 +1,8 @@
+{
+  "source": "https://archive.ics.uci.edu/static/public/502/online+retail+ii.zip",
+  "source_sha256": "572e36277c2390fbfde10664750731e0a86f55e33470d91919085f0408e67bfb",
+  "data_credit": "Chen, D. (2012). Online Retail II [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5CG6D",
+  "license": "CC BY 4.0",
+  "postgresql": "18.1",
+  "public_exports": "Aggregated transformations, no raw records or customer IDs."
+}

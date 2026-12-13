@@ -1,0 +1,9 @@
+test,passed
+Cohort month zero equals initial cohort membership,t
+Country net reconciles within rounding tolerance,t
+Gross minus credits equals net to rounding tolerance,t
+Month net reconciles within rounding tolerance,t
+No cohort retention above one or below zero,t
+RFM segments partition known buyers,t
+Source classification partitions all rows,t
+"UCI row count 1,067,371",t

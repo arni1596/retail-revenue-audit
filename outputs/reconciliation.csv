@@ -1,0 +1,2 @@
+source_rows,sale_rows,return_rows,excluded_rows,missing_customer_rows,unknown_buyer_sale_rows,cancellation_prefix_rows,sale_orders,gross_sales_gbp,returns_gbp,net_revenue_gbp,unknown_buyer_sales_gbp,duplicate_excess_rows,duplicate_gross_gbp,duplicate_returns_gbp,duplicate_net_gbp,dedup_net_revenue_gbp,known_buyers,first_date,last_date
+1067371,1041670,19493,6208,243007,236121,19494,40077,20972594.57,1527041.43,19445553.14,3229165.39,34335,496334.12,64617.25,431716.87,19013836.27,5878,2009-12-01,2011-12-09

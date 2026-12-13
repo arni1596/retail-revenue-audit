@@ -1,0 +1,8 @@
+source_sheet,line_type,rows,signed_amount_gbp
+1,nonpositive_or_missing_price,3690,-136552.02
+1,positive_cancellation,1,373.57
+1,return,10205,-630228.94
+1,sale,511565,10305892.02
+2,nonpositive_or_missing_price,2517,-22124.12
+2,return,9288,-896812.49
+2,sale,530105,10666702.54

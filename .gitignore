@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+*.zip
+online_retail_II.xlsx
+raw.csv
+pgdata/

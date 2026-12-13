@@ -1,0 +1,5 @@
+segment,customers,avg_recency_days,avg_purchase_frequency,gross_sales_gbp,gross_per_customer_gbp
+High-value recent,1040,15.67,19.18,11197408.75,10766.74
+Other repeat buyers,2953,164.81,4.57,4968429.36,1682.50
+At-risk valuable,279,410.88,6.90,1075344.72,3854.28
+One-time buyers,1606,354.27,1.00,502246.35,312.73
