@@ -1,6 +1,14 @@
 # Revenue & Customer Intelligence
 
-A PostgreSQL analysis of historical online retail transactions. It separates purchase sales and returns, measures repetition among identifiable customers, and makes the data rules visible in the SQL and financial reconciliation. The published deliverables are aggregate outputs, an Excel workbook, visualizations, and a Tableau implementation specification.
+How much transaction value remains after returns, and how sensitive is it to duplicate-looking lines?
+
+![Monthly net transaction value from 2009 to 2011, with the partial final month distinguished](assets/study.svg)
+
+PostgreSQL classifies both UCI workbook sheets and measures repeat purchasing among identifiable buyers. The report keeps buyer coverage explicit and treats partial months separately.
+
+The scoped net value is £19.45 million. Exact deduplication lowers it by £431,716.87, so line identity matters before any operational cleanup.
+
+![Market concentration, selected retention cohorts, and net value under two duplicate policies](assets/detail.svg)
 
 ## Dataset and scope
 
