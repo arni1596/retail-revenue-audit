@@ -1,27 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="680" height="404" viewBox="0 0 680 404" role="img" aria-labelledby="title desc">
-<title id="title">Revenue and Customer Intelligence</title>
-<desc id="desc">Monthly net value from UCI Online Retail II. Net value was £19.45 million. November 2011 peaked near £1.46 million. December 2011 is partial.</desc>
-<rect x="0" y="0" width="680" height="404" fill="#17243A"/>
-<text x="36" y="41" fill="#B6A6CB" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="650" text-anchor="start" letter-spacing="2">REVENUE &amp; CUSTOMER INTELLIGENCE</text>
-<text x="644" y="41" fill="#B6A6CB" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="end" letter-spacing="0">2009–2011</text>
-<line x1="36" y1="59" x2="644" y2="59" stroke="#425165" stroke-width="1"/>
-<text x="36" y="123" fill="#F4ECDB" font-family="Georgia, Times New Roman, serif" font-size="39" font-weight="400" text-anchor="start" letter-spacing="0">£19.45m in net value</text>
-<text x="36" y="157" fill="#EBDDD5" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Online Retail II · Recorded purchases less returns</text>
-<line x1="92" y1="313.0" x2="640" y2="313.0" stroke="#425165" stroke-width="1"/>
-<text x="78" y="319.0" fill="#EBDDD5" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="end" letter-spacing="0">£0m</text>
-<line x1="92" y1="270.5" x2="640" y2="270.5" stroke="#425165" stroke-width="1"/>
-<text x="78" y="276.5" fill="#EBDDD5" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="end" letter-spacing="0">£0.5m</text>
-<line x1="92" y1="228.0" x2="640" y2="228.0" stroke="#425165" stroke-width="1"/>
-<text x="78" y="234.0" fill="#EBDDD5" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="end" letter-spacing="0">£1m</text>
-<line x1="92" y1="185.5" x2="640" y2="185.5" stroke="#425165" stroke-width="1"/>
-<text x="78" y="191.5" fill="#EBDDD5" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="end" letter-spacing="0">£1.5m</text>
-<polyline points="92.00,245.01 114.80,259.96 137.60,267.72 160.40,247.90 183.20,258.25 206.00,260.70 228.80,255.22 251.60,260.36 274.40,257.17 297.20,240.44 320.00,220.85 342.80,192.07 365.60,217.25 388.40,265.40 411.20,270.66 434.00,254.92 456.80,271.08 479.60,251.52 502.40,254.25 525.20,255.09 548.00,253.09 570.80,226.33 593.60,221.99 616.40,188.75 616.40,313.00 92.00,313.00" fill="#536B80" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="92.00,245.01 114.80,259.96 137.60,267.72 160.40,247.90 183.20,258.25 206.00,260.70 228.80,255.22 251.60,260.36 274.40,257.17 297.20,240.44 320.00,220.85 342.80,192.07 365.60,217.25 388.40,265.40 411.20,270.66 434.00,254.92 456.80,271.08 479.60,251.52 502.40,254.25 525.20,255.09 548.00,253.09 570.80,226.33 593.60,221.99 616.40,188.75" fill="none" stroke="#F4ECDB" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-<line x1="616.4" y1="188.75071874999998" x2="639.2" y2="276.13668915" stroke="#B6A6CB" stroke-width="3" stroke-dasharray="5 5"/>
-<circle cx="616.4" cy="188.75071874999998" r="5" fill="#EBDDD5"/>
-<text x="607.4" y="175.75071874999998" fill="#EBDDD5" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="end" letter-spacing="0">Nov 2011 peak</text>
-<text x="92" y="345" fill="#EBDDD5" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" letter-spacing="0">Dec 2009</text>
-<text x="365.6" y="345" fill="#EBDDD5" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" letter-spacing="0">Dec 2010</text>
-<text x="639.2" y="345" fill="#EBDDD5" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="end" letter-spacing="0">Dec 2011*</text>
-<text x="36" y="382" fill="#B6A6CB" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" letter-spacing="0">*Partial month through December 9</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="704" viewBox="0 0 1200 704" role="img">
+  <title>Net transaction value is £19.45 million</title>
+  <desc>Public UCI Online Retail II. Source lines keep net transaction value of £19,445,553.14. Exact-match deduplication lowers net by £431,716.87 to £19,013,836.27.</desc>
+  <rect width="1200" height="704" fill="#faf4e9"/>
+  <text x="48" y="52" fill="#6438a2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" letter-spacing="1.8">REVENUE AND CUSTOMER INTELLIGENCE</text>
+  <text x="1152" y="52" fill="#24183b" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="end" fill-opacity="0.72">PUBLIC UCI DATA</text>
+  <line x1="48" y1="72" x2="1152" y2="72" stroke="#6438a2" stroke-width="1.5"/>
+  <text x="48" y="132" fill="#24183b" font-family="Georgia, 'Times New Roman', Times, serif" font-size="54" font-weight="400" text-anchor="start">£19.45 million net</text>
+  <text x="48" y="176" fill="#24183b" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">Exact-match deduplication lowers that net by £431,716.87. Both treatments are kept.</text>
+  <rect x="48" y="214" width="540" height="292" fill="#fbd2b0"/>
+  <text x="76" y="258" fill="#6438a2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" letter-spacing="1.4">SOURCE LINES KEPT</text>
+  <text x="76" y="322" fill="#24183b" font-family="Georgia, 'Times New Roman', Times, serif" font-size="40" font-weight="400" text-anchor="start">£19,445,553.14</text>
+  <text x="76" y="360" fill="#24183b" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start">Net transaction value</text>
+  <line x1="76" y1="388" x2="548" y2="388" stroke="#24183b" stroke-opacity="0.18"/>
+  <text x="76" y="428" fill="#24183b" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start">Gross sales  £20,972,594.57</text>
+  <text x="76" y="464" fill="#24183b" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start">Returns  £1,527,041.43</text>
+  <rect x="612" y="214" width="540" height="292" fill="#17243a"/>
+  <text x="640" y="258" fill="#fbd2b0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" letter-spacing="1.4">EXACT-MATCH DEDUP</text>
+  <text x="640" y="322" fill="#faf4e9" font-family="Georgia, 'Times New Roman', Times, serif" font-size="40" font-weight="400" text-anchor="start">£19,013,836.27</text>
+  <text x="640" y="360" fill="#fbd2b0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">Lower by £431,716.87</text>
+  <line x1="640" y1="388" x2="1112" y2="388" stroke="#faf4e9" stroke-opacity="0.28"/>
+  <text x="640" y="428" fill="#faf4e9" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start">Repeated source lines removed</text>
+  <text x="640" y="464" fill="#faf4e9" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill-opacity="0.82">Source-line net stays on the left</text>
+  <rect x="48" y="540" width="1000.89" height="28" fill="#6438a2"/>
+  <rect x="1048.89" y="540" width="22.73" height="28" fill="#17243a"/>
+  <rect x="1071.62" y="540" width="80.38" height="28" fill="#fbd2b0" stroke="#6438a2" stroke-width="1.5"/>
+  <rect x="48" y="588" width="14" height="14" fill="#6438a2"/>
+  <text x="72" y="601" fill="#24183b" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start">Net kept after dedup  £19,013,836.27</text>
+  <rect x="430" y="588" width="14" height="14" fill="#17243a"/>
+  <text x="454" y="601" fill="#24183b" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start">Removed by dedup  £431,716.87</text>
+  <rect x="820" y="588" width="14" height="14" fill="#fbd2b0"/>
+  <rect x="820" y="588" width="14" height="14" fill="none" stroke="#24183b" stroke-opacity="0.35"/>
+  <text x="844" y="601" fill="#24183b" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start">Returns  £1,527,041.43</text>
+  <text x="48" y="668" fill="#24183b" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill-opacity="0.72">Source outputs/reconciliation.csv · 2009-12-01 to 2011-12-09 · Public UCI data, not Salesforce</text>
 </svg>

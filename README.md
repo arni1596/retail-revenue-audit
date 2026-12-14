@@ -2,13 +2,13 @@
 
 How much transaction value remains after returns, and how sensitive is it to duplicate-looking lines?
 
-![Monthly net transaction value from 2009 to 2011, with the partial final month distinguished](assets/study.svg)
+![Net transaction value of £19.45 million, with source lines and exact-match deduplication kept as separate treatments](assets/study.svg)
 
 PostgreSQL classifies both UCI workbook sheets and measures repeat purchasing among identifiable buyers. The report keeps buyer coverage explicit and treats partial months separately.
 
 The scoped net value is £19.45 million. Exact deduplication lowers it by £431,716.87, so line identity matters before any operational cleanup.
 
-![Market concentration, selected retention cohorts, and net value under two duplicate policies](assets/detail.svg)
+![Gross sales divided into returns, net removed by exact-match dedup, and net kept after dedup](assets/detail.svg)
 
 ## Dataset and scope
 
@@ -22,6 +22,12 @@ The pipeline uses Python’s standard library and PostgreSQL command-line binari
 
 ```powershell
 python run.py --psql 'C:/Program Files/PostgreSQL/18/bin/psql.exe' --local
+```
+
+Redraw the two figures from the published reconciliation export:
+
+```text
+python scripts/render_figure.py
 ```
 
 Run the artifact checks after generating the reports:

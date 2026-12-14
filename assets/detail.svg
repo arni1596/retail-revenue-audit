@@ -1,104 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="680" height="704" viewBox="0 0 680 704" role="img" aria-labelledby="title desc">
-<title id="title">Retail concentration, repeat purchasing and duplicate sensitivity</title>
-<desc id="desc">The UK represents 85.1% of net value. A sample of six cohorts shows repeat purchasing from their first observed month. Deduplication changes net value from £19.45m to £19.01m.</desc>
-<rect x="0" y="0" width="680" height="704" fill="#F4ECDB"/>
-<text x="36" y="41" fill="#604D73" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="650" text-anchor="start" letter-spacing="2">RETAIL ANALYSIS</text>
-<line x1="36" y1="59" x2="644" y2="59" stroke="#C9C0B4" stroke-width="1"/>
-<text x="36" y="110" fill="#17243A" font-family="Georgia, Times New Roman, serif" font-size="30" font-weight="400" text-anchor="start" letter-spacing="0">The UK accounts for most net value</text>
-<rect x="36" y="136" width="517.1804011618874" height="20" fill="#536B80"/>
-<rect x="553.1804011618874" y="136" width="90.81959883811257" height="20" fill="#B6A6CB"/>
-<text x="36" y="187" fill="#17243A" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="650" text-anchor="start" letter-spacing="0">UK · 85.1%</text>
-<text x="644" y="187" fill="#17243A" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="400" text-anchor="end" letter-spacing="0">Other markets · 14.9%</text>
-<line x1="36" y1="211" x2="644" y2="211" stroke="#C9C0B4" stroke-width="1"/>
-<text x="36" y="256" fill="#17243A" font-family="Georgia, Times New Roman, serif" font-size="30" font-weight="400" text-anchor="start" letter-spacing="0">Early return visits</text>
-<text x="36" y="288" fill="#334257" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Purchasers in their first 6 observed months</text>
-<text x="188" y="321" fill="#334257" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">0</text>
-<text x="264" y="321" fill="#334257" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">1</text>
-<text x="340" y="321" fill="#334257" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">2</text>
-<text x="416" y="321" fill="#334257" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">3</text>
-<text x="492" y="321" fill="#334257" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">4</text>
-<text x="568" y="321" fill="#334257" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">5</text>
-<text x="36" y="353" fill="#334257" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" letter-spacing="0">Dec 2009</text>
-<rect x="154" y="332" width="69" height="26" fill="#17243A"/>
-<text x="188.5" y="350" fill="#F4ECDB" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">100%</text>
-<rect x="230" y="332" width="69" height="26" fill="#A9A4BF"/>
-<text x="264.5" y="350" fill="#17243A" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">35%</text>
-<rect x="306" y="332" width="69" height="26" fill="#A9A4BF"/>
-<text x="340.5" y="350" fill="#17243A" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">33%</text>
-<rect x="382" y="332" width="69" height="26" fill="#536B80"/>
-<text x="416.5" y="350" fill="#F4ECDB" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">43%</text>
-<rect x="458" y="332" width="69" height="26" fill="#A9A4BF"/>
-<text x="492.5" y="350" fill="#17243A" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">38%</text>
-<rect x="534" y="332" width="69" height="26" fill="#A9A4BF"/>
-<text x="568.5" y="350" fill="#17243A" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">36%</text>
-<text x="36" y="384" fill="#334257" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" letter-spacing="0">Apr 2010</text>
-<rect x="154" y="363" width="69" height="26" fill="#17243A"/>
-<text x="188.5" y="381" fill="#F4ECDB" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">100%</text>
-<rect x="230" y="363" width="69" height="26" fill="#D8C8D8"/>
-<text x="264.5" y="381" fill="#17243A" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">19%</text>
-<rect x="306" y="363" width="69" height="26" fill="#D8C8D8"/>
-<text x="340.5" y="381" fill="#17243A" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">19%</text>
-<rect x="382" y="363" width="69" height="26" fill="#D8C8D8"/>
-<text x="416.5" y="381" fill="#17243A" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">16%</text>
-<rect x="458" y="363" width="69" height="26" fill="#D8C8D8"/>
-<text x="492.5" y="381" fill="#17243A" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">18%</text>
-<rect x="534" y="363" width="69" height="26" fill="#A9A4BF"/>
-<text x="568.5" y="381" fill="#17243A" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">22%</text>
-<text x="36" y="415" fill="#334257" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" letter-spacing="0">Aug 2010</text>
-<rect x="154" y="394" width="69" height="26" fill="#17243A"/>
-<text x="188.5" y="412" fill="#F4ECDB" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">100%</text>
-<rect x="230" y="394" width="69" height="26" fill="#D8C8D8"/>
-<text x="264.5" y="412" fill="#17243A" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">20%</text>
-<rect x="306" y="394" width="69" height="26" fill="#A9A4BF"/>
-<text x="340.5" y="412" fill="#17243A" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">30%</text>
-<rect x="382" y="394" width="69" height="26" fill="#A9A4BF"/>
-<text x="416.5" y="412" fill="#17243A" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">32%</text>
-<rect x="458" y="394" width="69" height="26" fill="#D8C8D8"/>
-<text x="492.5" y="412" fill="#17243A" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">17%</text>
-<rect x="534" y="394" width="69" height="26" fill="#D8C8D8"/>
-<text x="568.5" y="412" fill="#17243A" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">12%</text>
-<text x="36" y="446" fill="#334257" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" letter-spacing="0">Dec 2010</text>
-<rect x="154" y="425" width="69" height="26" fill="#17243A"/>
-<text x="188.5" y="443" fill="#F4ECDB" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">100%</text>
-<rect x="230" y="425" width="69" height="26" fill="#D8C8D8"/>
-<text x="264.5" y="443" fill="#17243A" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">9%</text>
-<rect x="306" y="425" width="69" height="26" fill="#D8C8D8"/>
-<text x="340.5" y="443" fill="#17243A" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">5%</text>
-<rect x="382" y="425" width="69" height="26" fill="#D8C8D8"/>
-<text x="416.5" y="443" fill="#17243A" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">9%</text>
-<rect x="458" y="425" width="69" height="26" fill="#D8C8D8"/>
-<text x="492.5" y="443" fill="#17243A" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">12%</text>
-<rect x="534" y="425" width="69" height="26" fill="#D8C8D8"/>
-<text x="568.5" y="443" fill="#17243A" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">7%</text>
-<text x="36" y="477" fill="#334257" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" letter-spacing="0">Apr 2011</text>
-<rect x="154" y="456" width="69" height="26" fill="#17243A"/>
-<text x="188.5" y="474" fill="#F4ECDB" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">100%</text>
-<rect x="230" y="456" width="69" height="26" fill="#A9A4BF"/>
-<text x="264.5" y="474" fill="#17243A" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">25%</text>
-<rect x="306" y="456" width="69" height="26" fill="#D8C8D8"/>
-<text x="340.5" y="474" fill="#17243A" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">20%</text>
-<rect x="382" y="456" width="69" height="26" fill="#D8C8D8"/>
-<text x="416.5" y="474" fill="#17243A" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">20%</text>
-<rect x="458" y="456" width="69" height="26" fill="#D8C8D8"/>
-<text x="492.5" y="474" fill="#17243A" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">18%</text>
-<rect x="534" y="456" width="69" height="26" fill="#A9A4BF"/>
-<text x="568.5" y="474" fill="#17243A" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">24%</text>
-<text x="36" y="508" fill="#334257" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" letter-spacing="0">Aug 2011</text>
-<rect x="154" y="487" width="69" height="26" fill="#17243A"/>
-<text x="188.5" y="505" fill="#F4ECDB" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">100%</text>
-<rect x="230" y="487" width="69" height="26" fill="#A9A4BF"/>
-<text x="264.5" y="505" fill="#17243A" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">27%</text>
-<rect x="306" y="487" width="69" height="26" fill="#A9A4BF"/>
-<text x="340.5" y="505" fill="#17243A" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">31%</text>
-<rect x="382" y="487" width="69" height="26" fill="#A9A4BF"/>
-<text x="416.5" y="505" fill="#17243A" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">26%</text>
-<rect x="458" y="487" width="69" height="26" fill="#D8C8D8"/>
-<text x="492.5" y="505" fill="#17243A" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">17%*</text>
-<rect x="534" y="487" width="69" height="26" fill="#E5DCD0"/>
-<text x="568.5" y="505" fill="#334257" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">—</text>
-<text x="36" y="539" fill="#334257" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" letter-spacing="0">*Partial month. A dash means the month falls outside the dataset.</text>
-<line x1="36" y1="562" x2="644" y2="562" stroke="#C9C0B4" stroke-width="1"/>
-<text x="36" y="610" fill="#17243A" font-family="Georgia, Times New Roman, serif" font-size="29" font-weight="400" text-anchor="start" letter-spacing="0">Duplicate sensitivity</text>
-<text x="36" y="648" fill="#17243A" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">£19.45m original · £19.01m after exact deduplication</text>
-<text x="36" y="676" fill="#334257" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" letter-spacing="0">34,335 repeated rows account for a £431,717 difference.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="648" viewBox="0 0 1200 648" role="img">
+  <title>Gross sales under both duplicate treatments</title>
+  <desc>Gross sales of £20,972,594.57 split into net kept after exact-match dedup £19,013,836.27, net removed by that dedup £431,716.87, and returns £1,527,041.43.</desc>
+  <rect width="1200" height="648" fill="#faf4e9"/>
+  <text x="48" y="52" fill="#6438a2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" letter-spacing="1.8">REVENUE AND CUSTOMER INTELLIGENCE</text>
+  <text x="1152" y="52" fill="#24183b" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="end" fill-opacity="0.72">SAME GROSS SALES</text>
+  <line x1="48" y1="72" x2="1152" y2="72" stroke="#6438a2" stroke-width="1.5"/>
+  <text x="48" y="132" fill="#24183b" font-family="Georgia, 'Times New Roman', Times, serif" font-size="48" font-weight="400" text-anchor="start">£20,972,594.57</text>
+  <text x="48" y="176" fill="#24183b" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">Gross sales, split into the two net treatments and returns.</text>
+  <rect x="48" y="230" width="1000.89" height="72" fill="#6438a2"/>
+  <rect x="1048.89" y="230" width="22.73" height="72" fill="#17243a"/>
+  <rect x="1071.62" y="230" width="80.38" height="72" fill="#fbd2b0" stroke="#6438a2" stroke-width="1.5"/>
+  <text x="48" y="348" fill="#6438a2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" letter-spacing="1.2">NET KEPT AFTER DEDUP</text>
+  <text x="48" y="392" fill="#24183b" font-family="Georgia, 'Times New Roman', Times, serif" font-size="32" font-weight="400" text-anchor="start">£19,013,836.27</text>
+  <text x="430" y="348" fill="#6438a2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" letter-spacing="1.2">REMOVED BY EXACT DEDUP</text>
+  <text x="430" y="392" fill="#24183b" font-family="Georgia, 'Times New Roman', Times, serif" font-size="32" font-weight="400" text-anchor="start">£431,716.87</text>
+  <text x="820" y="348" fill="#6438a2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" letter-spacing="1.2">RETURNS</text>
+  <text x="820" y="392" fill="#24183b" font-family="Georgia, 'Times New Roman', Times, serif" font-size="32" font-weight="400" text-anchor="start">£1,527,041.43</text>
+  <line x1="48" y1="440" x2="1152" y2="440" stroke="#fbd2b0" stroke-width="3"/>
+  <text x="48" y="488" fill="#24183b" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">Source-line net is £19,013,836.27 + £431,716.87 = £19,445,553.14.</text>
+  <text x="48" y="528" fill="#24183b" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill-opacity="0.78">The dark sliver on the bar is the amount exact-match dedup removes. The pale end is returns.</text>
+  <text x="48" y="600" fill="#24183b" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill-opacity="0.72">Source outputs/reconciliation.csv · 2009-12-01 to 2011-12-09 · Public UCI data, not Salesforce</text>
 </svg>
