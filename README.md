@@ -81,3 +81,7 @@ RFM uses days from the last eligible purchase to the day after the last observed
 The previous checkout and result tables were unavailable for direct comparison. This is a reconstruction from the verified original dataset. Differences from any earlier figures need the original filters, date boundaries, and definitions before they can be attributed. Findings describe observed activity and do not establish the effect of a business intervention.
 
 Ishani Talukder directed the portfolio scope and approved the public release. AI assistance contributed to implementation, analysis, tests, and documentation. The published charts and reports reflect the documented rules and validation results.
+
+## Operational decision
+
+Keep both treatments in the executive workbook. An exact match across the available fields can be a legitimate repeat purchase. Before changing a financial total, request immutable source line IDs and reconcile the affected lines to transaction records. The £431,716.87 difference is sensitivity to an analytical assumption and does not establish overstated sales.
