@@ -1,0 +1,6 @@
+{
+  "framework": null,
+  "installCommand": "true",
+  "buildCommand": "bash ../build_site.sh",
+  "outputDirectory": "build"
+}

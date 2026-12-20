@@ -24,3 +24,15 @@ dbt test --select month_coverage --profiles-dir .
 ```
 
 The final command must fail on the missing December 2011 row. Restore with `python prepare.py && dbt build --profiles-dir .`. The original CSVs are never changed. The validated model is exported as CSV because the Evidence connector uses a different DuckDB storage version; the report reads the tested export, not the database binary.
+
+## Deploy at a root domain
+
+The hosting build must run the entire data pipeline, not just Evidence. From the repository root run `bash analytics/build_site.sh`. The script installs the dbt adapter, validates the public input summaries, exports the resulting table and compiles Evidence. If any data contract fails, no new report is built.
+
+### Vercel
+
+Import this repository, select **Other**, set Root Directory to `analytics/reports`, and allow build access to files outside that directory. The checked-in `vercel.json` defines the install/build commands and `build` output. Select Node 22.x. Use the generated `*.vercel.app` origin at its root. No credentials are stored in this repository.
+
+### Cloudflare Pages (alternative)
+
+Import the repository, select no framework, use root directory `analytics/reports`, build command `bash ../build_site.sh`, output directory `build`, and Node 22. The host must provide Python 3.11 or 3.12. The script installs its dependencies itself. Deployment requires an authenticated hosting account and is not automatically configured by this repository.
