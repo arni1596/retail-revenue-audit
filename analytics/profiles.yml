@@ -1,0 +1,7 @@
+retail_audit:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: warehouse.duckdb
+      threads: 2

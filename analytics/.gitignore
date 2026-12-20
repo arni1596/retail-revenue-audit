@@ -1,0 +1,10 @@
+seeds/*.csv
+warehouse.duckdb*
+target/
+logs/
+dbt_packages/
+.venv/
+reports/node_modules/
+reports/.evidence/
+reports/.svelte-kit/
+reports/build/

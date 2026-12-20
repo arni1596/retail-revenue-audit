@@ -1,0 +1,14 @@
+version: 2
+models:
+  - name: monthly
+    columns:
+      - name: month
+        data_tests: [unique, not_null]
+      - name: net_gbp
+        data_tests: [not_null]
+      - name: gross_gbp
+        data_tests: [not_null]
+      - name: returns_gbp
+        data_tests: [not_null]
+      - name: partial_month
+        data_tests: [not_null]
