@@ -28,6 +28,7 @@ jobs:
           python -c 'import json; r=json.load(open("target/run_results.json")); assert len(r["results"])==1 and r["results"][0]["status"]=="fail"'
           python prepare.py
           dbt build --profiles-dir .
+      - run: python export_report.py
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
