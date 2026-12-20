@@ -1,0 +1,10 @@
+name: retail_audit
+version: '1.0.0'
+config-version: 2
+profile: retail_audit
+model-paths: ['models']
+seed-paths: ['seeds']
+test-paths: ['tests']
+models:
+  retail_audit:
+    +materialized: table

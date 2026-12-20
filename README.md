@@ -1,4 +1,4 @@
-# Revenue & Customer Intelligence
+# Retail revenue audit
 
 How much transaction value remains after returns, and how sensitive is it to duplicate-looking lines?
 
@@ -9,6 +9,15 @@ PostgreSQL classifies both UCI workbook sheets and measures repeat purchasing am
 The scoped net value is £19.45 million. Exact deduplication lowers it by £431,716.87, so line identity matters before any operational cleanup.
 
 ![Gross sales divided into returns, net removed by exact-match dedup, and net kept after dedup](assets/detail.svg)
+
+```mermaid
+flowchart LR
+  A[Public PostgreSQL summary CSVs] --> B[dbt and DuckDB contracts]
+  B --> C[Validated monthly export]
+  C --> D[Evidence report]
+```
+
+[Build the interactive report and falsify a data contract](analytics/README.md).
 
 ## Dataset and scope
 
