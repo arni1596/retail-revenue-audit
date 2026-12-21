@@ -78,7 +78,6 @@ def load_archive(source, csv_path):
                 print(f"Loaded sheet {number}: {count:,} transaction lines.", flush=True)
 
 
-# PostgreSQL launcher adapted from this portfolio's GTM Intelligence runner.
 def call(args, label, quiet=False):
     completed = subprocess.run(args, capture_output=True, text=True, encoding="utf-8", errors="replace")
     if completed.returncode:
