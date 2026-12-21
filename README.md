@@ -5,8 +5,8 @@ This project takes the UCI Online Retail II workbook, two sheets of invoice line
 ## Run It Locally
 
 ```bash
-git clone https://github.com/arni1596/revenue-customer-intelligence.git
-cd revenue-customer-intelligence && sudo apt-get update && sudo apt-get install -y postgresql
+git clone https://github.com/arni1596/retail-revenue-audit.git
+cd retail-revenue-audit && sudo apt-get update && sudo apt-get install -y postgresql
 python3 -m unittest discover -s tests -v
 ```
 
