@@ -9,7 +9,7 @@ python -m venv .venv
 source .venv/bin/activate
 pip install dbt-duckdb==1.9.6
 python prepare.py
-dbt build --profiles-dir .
+dbt build --profiles-dir . --exclude tag:archive dbt_fixture_controls dbt_reconciliation
 python export_report.py
 cd reports && npm install && npm run sources && npm run build
 ```
@@ -19,11 +19,11 @@ To falsify the coverage test, return to analytics:
 ```sh
 python prepare.py --drop-month
 dbt seed --full-refresh --profiles-dir .
-dbt run --profiles-dir .
+dbt run --profiles-dir . --exclude tag:archive
 dbt test --select month_coverage --profiles-dir .
 ```
 
-The final command must fail on the missing December 2011 row. Restore with `python prepare.py && dbt build --profiles-dir .`. The original CSVs are never changed. The validated model is exported as CSV because the Evidence connector uses a different DuckDB storage version; the report reads the tested export, not the database binary.
+The final command must fail on the missing December 2011 row. Restore with `python prepare.py && dbt build --profiles-dir . --exclude tag:archive dbt_fixture_controls dbt_reconciliation`. The original CSVs are never changed. The validated model is exported as CSV because the Evidence connector uses a different DuckDB storage version; the report reads the tested export, not the database binary.
 
 ## Deploy at a root domain
 

@@ -43,7 +43,7 @@ def postgres_bin():
         candidates.append(Path(found))
     candidates.extend(sorted(Path("/usr/lib/postgresql").glob("*/bin/psql")))
     for path in candidates:
-        if path.is_file() and path.with_name("initdb").is_file() and path.with_name("pg_ctl").is_file():
+        if path.is_file() and path.with_name("initdb" + path.suffix).is_file() and path.with_name("pg_ctl" + path.suffix).is_file():
             return path.resolve()
     raise RuntimeError("PostgreSQL bin with psql, initdb, and pg_ctl was not found")
 
