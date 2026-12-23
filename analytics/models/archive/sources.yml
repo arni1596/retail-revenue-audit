@@ -1,0 +1,23 @@
+version: 2
+sources:
+  - name: uci
+    schema: main
+    tables:
+      - name: raw_retail
+models:
+  - name: stg_retail_lines
+    columns:
+      - name: source_line_id
+        data_tests: [not_null, unique]
+      - name: line_type
+        data_tests:
+          - accepted_values:
+              values: ['missing_invoice_or_date', 'nonpositive_or_missing_price', 'zero_or_missing_quantity', 'return', 'positive_cancellation', 'sale']
+  - name: fct_revenue
+    columns:
+      - name: source_line_id
+        data_tests: [not_null, unique]
+  - name: mart_monthly_revenue
+    columns:
+      - name: month
+        data_tests: [not_null, unique]

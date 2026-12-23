@@ -8,3 +8,5 @@ test-paths: ['tests']
 models:
   retail_audit:
     +materialized: table
+    archive:
+      +tags: ['archive']

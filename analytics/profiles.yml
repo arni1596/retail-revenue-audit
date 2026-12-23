@@ -5,3 +5,7 @@ retail_audit:
       type: duckdb
       path: warehouse.duckdb
       threads: 2
+    source_audit:
+      type: duckdb
+      path: source-audit.duckdb
+      threads: 2

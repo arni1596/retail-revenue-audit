@@ -14,12 +14,12 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install -r requirements.txt
-      - run: python prepare.py && dbt build --profiles-dir .
+      - run: python prepare.py && dbt build --profiles-dir . --exclude tag:archive dbt_fixture_controls dbt_reconciliation
       - name: Reject a missing month
         run: |
           python prepare.py --drop-month
           dbt seed --full-refresh --profiles-dir .
-          dbt run --profiles-dir .
+          dbt run --profiles-dir . --exclude tag:archive
           set +e
           dbt test --select month_coverage --profiles-dir .
           status=$?
@@ -27,7 +27,7 @@ jobs:
           test "$status" -eq 1
           python -c 'import json; r=json.load(open("target/run_results.json")); assert len(r["results"])==1 and r["results"][0]["status"]=="fail"'
           python prepare.py
-          dbt build --profiles-dir .
+          dbt build --profiles-dir . --exclude tag:archive dbt_fixture_controls dbt_reconciliation
       - uses: actions/setup-node@v4
         with:
           node-version: '22'

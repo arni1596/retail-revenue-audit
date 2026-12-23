@@ -8,3 +8,5 @@ reports/node_modules/
 reports/.evidence/
 reports/.svelte-kit/
 reports/build/
+.user.yml
+source-audit.duckdb*

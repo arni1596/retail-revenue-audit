@@ -36,3 +36,7 @@ Ran 5 tests in 0.748s
 
 OK
 ```
+
+## DuckDB warehouse
+
+[Run the dbt audit](docs/dbt-audit.md) to compare both net treatments from the verified UCI archive. The lineage documents each model's grain, and CI runs a small fixture with repeated sales, cancellation reversals, and missing identifiers.

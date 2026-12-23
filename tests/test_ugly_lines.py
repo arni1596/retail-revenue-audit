@@ -43,7 +43,7 @@ def postgres_bin():
         candidates.append(Path(found))
     candidates.extend(sorted(Path("/usr/lib/postgresql").glob("*/bin/psql")))
     for path in candidates:
-        if path.is_file() and path.with_name("initdb").is_file() and path.with_name("pg_ctl").is_file():
+        if path.is_file() and path.with_name("initdb" + path.suffix).is_file() and path.with_name("pg_ctl" + path.suffix).is_file():
             return path.resolve()
     raise RuntimeError("PostgreSQL bin with psql, initdb, and pg_ctl was not found")
 
@@ -74,15 +74,19 @@ def local_cluster(psql):
         with socket.socket() as listener:
             listener.bind(("127.0.0.1", 0))
             port = listener.getsockname()[1]
-        # Ubuntu keeps the socket lock in /var/run/postgresql, which this user cannot write.
-        started = subprocess.run(
-            [str(ctl), "-D", str(db), "-l", str(log), "-w", "start",
-             "-o", f"-h 127.0.0.1 -p {port} -k {scratch}"],
-            capture_output=True, text=True, timeout=70,
-        )
+        options = f"-h 127.0.0.1 -p {port}"
+        if os.name != "nt":
+            # Avoid the system socket directory on a restricted CI runner.
+            options += f" -k {scratch}"
+        launch_log = scratch / "pg_ctl.log"
+        with launch_log.open("wb") as stream:
+            started = subprocess.run(
+                [str(ctl), "-D", str(db), "-l", str(log), "-w", "start", "-o", options],
+                stdout=stream, stderr=subprocess.STDOUT, timeout=70,
+            )
         if started.returncode:
-            detail = log.read_text(encoding="utf-8", errors="replace") if log.exists() else started.stderr
-            raise RuntimeError("PostgreSQL startup failed: " + detail)
+            report = log if log.exists() else launch_log
+            raise RuntimeError("PostgreSQL startup failed: " + report.read_text(encoding="utf-8", errors="replace"))
         try:
             yield f"host=127.0.0.1 port={port} user=retail_local dbname=postgres connect_timeout=5", scratch
         finally:
