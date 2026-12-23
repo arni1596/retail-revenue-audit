@@ -46,15 +46,15 @@ def main():
                 archive = Path(staging) / 'retail.zip'
                 urlretrieve(SOURCE, archive)
             load_archive(archive, path)
-        with duckdb.connect(str(ANALYTICS / 'warehouse.duckdb')) as conn:
+        with duckdb.connect(str(ANALYTICS / 'source-audit.duckdb')) as conn:
             conn.execute(schema)
             conn.execute('COPY raw_retail FROM ? (HEADER false)', [str(path)])
     # dbt parses the existing report's seed references before selecting models.
     subprocess.run([sys.executable, 'prepare.py'], cwd=ANALYTICS, check=True)
     dbt = Path(sys.executable).with_name('dbt.exe' if sys.platform == 'win32' else 'dbt')
-    subprocess.run([str(dbt), 'build', '--profiles-dir', '.', '--select', 'tag:archive', '--vars',
+    subprocess.run([str(dbt), 'build', '--profiles-dir', '.', '--target', 'source_audit', '--select', 'tag:archive', '--vars',
                     json.dumps({'fixture': args.fixture})], cwd=ANALYTICS, check=True)
-    with duckdb.connect(str(ANALYTICS / 'warehouse.duckdb')) as conn:
+    with duckdb.connect(str(ANALYTICS / 'source-audit.duckdb')) as conn:
         cursor = conn.execute('select * from mart_reconciliation')
         result = dict(zip((column[0] for column in cursor.description), cursor.fetchone()))
         print(result)

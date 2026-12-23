@@ -1,6 +1,6 @@
 # DuckDB and dbt audit
 
-The warehouse independently reproduces the existing PostgreSQL reconciliation. The original Excel, customer cohort and RFM reports retain the PostgreSQL runner. The monthly mart is suitable for Tableau or another BI tool and has no publishing requirement.
+The warehouse independently reproduces the existing PostgreSQL reconciliation. The original Excel, customer cohort and RFM reports retain the PostgreSQL runner. The raw audit uses its own DuckDB file so it does not replace the existing report warehouse. The monthly mart is suitable for Tableau or another BI tool and has no publishing requirement.
 
     Verified UCI ZIP → raw_retail → stg_retail_lines → int_exact_matches
                                                         ↓           ↓
@@ -25,9 +25,9 @@ Source provenance and license are documented in the README. A verified archive h
     pip install -r requirements-dbt.txt
     python scripts/dbt_run.py --fixture
     python scripts/dbt_run.py
-    dbt docs generate --project-dir analytics --profiles-dir analytics
+    dbt docs generate --project-dir analytics --profiles-dir analytics --target source_audit
 
-Activate the virtual environment before installing or running. Pass --source-zip with a local copy of the official archive for an offline run. The full run writes outputs/dbt_monthly_revenue.csv. Use target/manifest.json or dbt docs serve --project-dir analytics --profiles-dir analytics to inspect dbt lineage.
+Activate the virtual environment before installing or running. Pass --source-zip with a local copy of the official archive for an offline run. The full run writes outputs/dbt_monthly_revenue.csv. Use target/manifest.json or dbt docs serve --project-dir analytics --profiles-dir analytics --target source_audit to inspect dbt lineage.
 
 ## Interview walkthrough
 
