@@ -49,6 +49,8 @@ def main():
         with duckdb.connect(str(ANALYTICS / 'warehouse.duckdb')) as conn:
             conn.execute(schema)
             conn.execute('COPY raw_retail FROM ? (HEADER false)', [str(path)])
+    # dbt parses the existing report's seed references before selecting models.
+    subprocess.run([sys.executable, 'prepare.py'], cwd=ANALYTICS, check=True)
     dbt = Path(sys.executable).with_name('dbt.exe' if sys.platform == 'win32' else 'dbt')
     subprocess.run([str(dbt), 'build', '--profiles-dir', '.', '--select', 'tag:archive', '--vars',
                     json.dumps({'fixture': args.fixture})], cwd=ANALYTICS, check=True)
